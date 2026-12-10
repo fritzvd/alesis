@@ -5,7 +5,7 @@ Browser-based MIDI configuration editor for the Alesis V49 and VI49 keyboard con
 - **V49:** reads the current config from the keyboard and writes it back.
 - **VI49:** writes a program to one of 24 slots. The VI49 can't be read back yet, so you start from the default program or a file saved with *Save*. The protocol was reverse-engineered from the official editor with [`tools/vi49-sniffer`](tools/vi49-sniffer/README.md).
 
-**Browser Support:** Chrome, Edge, Brave (Web MIDI API required)
+**Browser Support:** Chrome, Edge, Brave and Firefox (Web MIDI API required)
 
 ## Development
 
