@@ -7,6 +7,9 @@ Browser-based MIDI configuration editor for the Alesis V49 and VI49 keyboard con
 
 **Browser Support:** Chrome, Edge, Brave and Firefox (Web MIDI API required)
 
+<img width="1511" height="744" alt="Screenshot 2026-12-10 at 16 03 09" src="https://github.com/user-attachments/assets/17b9c44d-5406-483d-bac8-4492237ec137" />
+
+
 ## Development
 
 ### Setup
